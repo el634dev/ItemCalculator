@@ -55,7 +55,6 @@ fun ItemCalculator(modifier: Modifier = Modifier) {
 
     var total by remember { mutableDoubleStateOf(0.00) }
     var subtotal by remember { mutableDoubleStateOf(0.00) }
-    //    Have to change since this is hard coded
     var tax by remember { mutableDoubleStateOf(0.00) }
 
     Column(
